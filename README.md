@@ -2,9 +2,9 @@
 | CS-665       | Software Design & Patterns |
 |--------------|----------------------------|
 | Name         | Laya Dang                  |
-| Date         | MM/DD/YYYY                 |
+| Date         | 12/08/2026                 |
 | Course       | Fall 2026                  |
-| Assignment # | TBD                        |
+| Assignment # | Final Project              |
 
 # Assignment Overview
 
@@ -19,7 +19,7 @@ This project requires:
 
 # GitHub Repository Link
 
-https://github.com/pd03-cs-665/cs-665-assignment-{ASSIGNMENT_NUMBER}
+https://github.com/pd03-cs-665/final-project
 
 # Implementation Description 
 
@@ -36,6 +36,8 @@ TODO
 TODO
 
 > If applicable, mention any design patterns you have used and explain why they were chosen.
+
+TODO
 
 # UML Diagram
 
