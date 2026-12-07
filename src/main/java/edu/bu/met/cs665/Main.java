@@ -1,29 +1,39 @@
 /**
- * Name: FIRST_NAME LAST_NAME
+ * Name: Laya Dang
  * Course: CS-665 Software Designs & Patterns
- * Date: MM/DD/YYYY
+ * Date: 12/08/2026
  * File Name: Main.java
- * Description: Demonstrates basic Log4j logging.
+ * Description: Program entry point.
  */
 
 package edu.bu.met.cs665;
 
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
+import edu.bu.met.cs665.flyweight.TrainConfigurationFactory;
 
-/**
- * Demonstrates basic Log4j logging.
- */
 public class Main {
-    private static final Logger LOGGER = LogManager.getLogger(Main.class);
 
     /**
-     * Run a small Log4j demonstration.
+     * Main program entry point.
      */
     public static void main(String[] args) {
-        LOGGER.info("Application started.");
-        LOGGER.debug("Debug details are useful while developing.");
-        LOGGER.warn("This is an example warning.");
-    }
 
+        TrainConfigurationFactory factory = new TrainConfigurationFactory();
+        
+        GreenLineTrain trainType7 = new GreenLineTrain(
+            factory.getTrainConfiguration("GL_TYPE_7"),
+            1,
+            "Kenmore",
+            "Boston College"
+        );
+
+        GreenLineTrain trainType7Another = new GreenLineTrain(
+            factory.getTrainConfiguration("GL_TYPE_7"),
+            2,
+            "Kenmore",
+            "Boston College"
+        );
+
+        trainType7.display();
+        trainType7Another.display();
+    }
 }

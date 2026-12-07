@@ -11,5 +11,5 @@ package edu.bu.met.cs665.flyweight;
 public interface TrainConfiguration {
 
     // Parameters are intrinsic (unique) data
-    void display(String trainId, String currentStation, String direction);
+    void display(int trainId, String currentStation, String direction);
 }
