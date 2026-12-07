@@ -118,10 +118,10 @@ public class TestTrainConfiguration {
     public void testDifferentTrainsShareSameConfiguration() {
         TrainConfiguration config = factory.getTrainConfiguration("GL_TYPE_7");
 
-        GreenLineTrain train1 = new GreenLineTrain(
+        Train train1 = new Train(
                 config, 1, "BU East", "Government Center");
 
-        GreenLineTrain train2 = new GreenLineTrain(
+        Train train2 = new Train(
                 config, 2, "Northeastern", "Medford/Tufts");
 
         train1.display();

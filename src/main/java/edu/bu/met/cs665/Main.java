@@ -19,14 +19,14 @@ public class Main {
 
         TrainConfigurationFactory factory = new TrainConfigurationFactory();
         
-        GreenLineTrain trainType7 = new GreenLineTrain(
+        Train trainType7 = new Train(
             factory.getTrainConfiguration("GL_TYPE_7"),
             1,
             "Kenmore",
             "Boston College"
         );
 
-        GreenLineTrain trainType7Another = new GreenLineTrain(
+        Train trainType7Another = new Train(
             factory.getTrainConfiguration("GL_TYPE_7"),
             2,
             "Kenmore",

@@ -10,12 +10,15 @@
 package edu.bu.met.cs665;
 
 import edu.bu.met.cs665.flyweight.TrainConfiguration;
+import edu.bu.met.cs665.state.TrainState;
 
-public class GreenLineTrain {
+public class Train {
     private final TrainConfiguration config;
     private final int trainId;
     private String currentStation;
     private String direction;
+
+    private TrainState state;
 
     /**
      * Green line train car constructor.
@@ -24,7 +27,7 @@ public class GreenLineTrain {
      * @param currentStation Current train station location.
      * @param direction Direction by terminus station.
      */
-    public GreenLineTrain(
+    public Train(
         TrainConfiguration config,
         int trainId,
         String currentStation,
@@ -37,7 +40,49 @@ public class GreenLineTrain {
         this.direction = direction;
     }
 
+    // Getters and setters
+    public int getTrainId() {
+        return this.trainId;
+    }
+
+    public void setCurrentStation(String station) {
+        this.currentStation = station;
+    }
+
+    public String getCurrentStation() {
+        return currentStation;
+    }
+
     public void display() {
         config.display(trainId, currentStation, direction);
+    }
+
+    // State management
+    public void setState(TrainState state) {
+        this.state = state;
+    }
+
+    public TrainState getState() {
+        return this.state;
+    }
+
+    public void board() {
+        state.board(this);
+    }
+
+    public void depart(String destination) {
+        state.depart(this, destination);
+    }
+
+    public void arrive(String station) {
+        state.arrive(this, station);
+    }
+
+    public void outOfService() {
+        state.outOfService(this);
+    }
+
+    public void restoreService() {
+        state.restoreService(this);
     }
 }
