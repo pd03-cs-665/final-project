@@ -1,0 +1,15 @@
+/**
+ * Name: Laya Dang
+ * Course: CS-665 Software Designs & Patterns
+ * Date: 12/08/2026
+ * File Name: TrainConfiguration.java
+ * Description: Flyweight interface for shared methods.
+ */
+
+package edu.bu.met.cs665.flyweight;
+
+public interface TrainConfiguration {
+
+    // Parameters are intrinsic (unique) data
+    void display(String trainId, String currentStation, String direction);
+}
