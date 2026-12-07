@@ -1,10 +1,10 @@
 package edu.bu.met.cs665;
 
-import edu.bu.met.cs665.flyweight.TrainConfiguration;
-import edu.bu.met.cs665.flyweight.TrainConfigurationFactory;
-import edu.bu.met.cs665.state.StoppedState;
-import edu.bu.met.cs665.state.MovingState;
-import edu.bu.met.cs665.state.RepairState;
+import edu.bu.met.cs665.trainconfiguration.TrainConfiguration;
+import edu.bu.met.cs665.trainconfiguration.TrainConfigurationFactory;
+import edu.bu.met.cs665.trainstate.MovingState;
+import edu.bu.met.cs665.trainstate.RepairState;
+import edu.bu.met.cs665.trainstate.StoppedState;
 
 import org.junit.Before;
 import org.junit.Test;
@@ -33,9 +33,6 @@ public class TestTrainState {
                 1,
                 "Boston College",
                 "Government Center");
-
-        // Initial state
-        train.setState(new StoppedState());
 
         originalOut = System.out;
         outputStream = new ByteArrayOutputStream();

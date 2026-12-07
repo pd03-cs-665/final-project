@@ -1,4 +1,4 @@
-package edu.bu.met.cs665.state;
+package edu.bu.met.cs665.trainstate;
 
 import edu.bu.met.cs665.Train;
 
@@ -11,7 +11,7 @@ public class StoppedState implements TrainState {
 
     @Override
     public void depart(Train train, String destination) {
-        System.out.println("Train " + train.getTrainId() +" departed for " + destination);
+        System.out.println("Train " + train.getTrainId() + " departed for " + destination);
 
         train.setCurrentStation(destination);
         train.setState(new MovingState());

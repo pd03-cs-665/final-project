@@ -9,8 +9,9 @@
 
 package edu.bu.met.cs665;
 
-import edu.bu.met.cs665.flyweight.TrainConfiguration;
-import edu.bu.met.cs665.state.TrainState;
+import edu.bu.met.cs665.trainconfiguration.TrainConfiguration;
+import edu.bu.met.cs665.trainstate.StoppedState;
+import edu.bu.met.cs665.trainstate.TrainState;
 
 public class Train {
     private final TrainConfiguration config;
@@ -38,6 +39,12 @@ public class Train {
         this.trainId = trainId;
         this.currentStation = currentStation;
         this.direction = direction;
+        // Initial state
+        this.state = new StoppedState();
+    }
+
+    public void display() {
+        config.display(trainId, currentStation, direction);
     }
 
     // Getters and setters
@@ -51,10 +58,6 @@ public class Train {
 
     public String getCurrentStation() {
         return currentStation;
-    }
-
-    public void display() {
-        config.display(trainId, currentStation, direction);
     }
 
     // State management

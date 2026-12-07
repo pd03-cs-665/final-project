@@ -6,7 +6,7 @@
  * Description: Concrete flyweight class defining extrinsic shared data for an MBTA train.
  */
 
-package edu.bu.met.cs665.flyweight;
+package edu.bu.met.cs665.trainconfiguration;
 
 
 public class GreenLineTrainConfiguration implements TrainConfiguration {
@@ -38,7 +38,7 @@ public class GreenLineTrainConfiguration implements TrainConfiguration {
 
     /**
      * Print current train configurations.
-     * @see edu.bu.met.cs665.flyweight.TrainConfiguration#display
+     * @see edu.bu.met.cs665.trainconfiguration.TrainConfiguration#display
      */
     @Override
     public void display(int trainId, String currentStation, String direction) {

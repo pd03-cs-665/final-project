@@ -1,4 +1,4 @@
-package edu.bu.met.cs665.state;
+package edu.bu.met.cs665.trainstate;
 
 import edu.bu.met.cs665.Train;
 

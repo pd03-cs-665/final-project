@@ -6,7 +6,7 @@
  * Description: Flyweight interface for shared methods.
  */
 
-package edu.bu.met.cs665.flyweight;
+package edu.bu.met.cs665.trainconfiguration;
 
 public interface TrainConfiguration {
 

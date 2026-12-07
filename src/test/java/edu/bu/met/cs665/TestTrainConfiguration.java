@@ -1,12 +1,12 @@
 package edu.bu.met.cs665;
 
-import edu.bu.met.cs665.flyweight.GreenLineTrainConfiguration;
-import edu.bu.met.cs665.flyweight.TrainConfiguration;
-import edu.bu.met.cs665.flyweight.TrainConfigurationFactory;
-
 import org.junit.Before;
 import org.junit.After;
 import org.junit.Test;
+
+import edu.bu.met.cs665.trainconfiguration.GreenLineTrainConfiguration;
+import edu.bu.met.cs665.trainconfiguration.TrainConfiguration;
+import edu.bu.met.cs665.trainconfiguration.TrainConfigurationFactory;
 
 import java.io.ByteArrayOutputStream;
 import java.io.PrintStream;

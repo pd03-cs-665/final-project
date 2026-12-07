@@ -6,7 +6,7 @@
  * Description: Flyweight factory for creating or re-using TrainConfiguration.
  */
 
-package edu.bu.met.cs665.flyweight;
+package edu.bu.met.cs665.trainconfiguration;
 
 import java.util.HashMap;
 import java.util.Map;

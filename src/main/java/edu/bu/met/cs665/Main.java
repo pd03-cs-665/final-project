@@ -8,7 +8,7 @@
 
 package edu.bu.met.cs665;
 
-import edu.bu.met.cs665.flyweight.TrainConfigurationFactory;
+import edu.bu.met.cs665.trainconfiguration.TrainConfigurationFactory;
 
 public class Main {
 
