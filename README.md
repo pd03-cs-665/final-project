@@ -12,6 +12,8 @@ The goal of this project is to represent MBTA train car data (specifically Green
 
 The rolling fleet stock is massive, with lots of different models working together on the same track and ongoing car replacement programs. It is not only important to keep track of what cars exist in the system, but having this data available could allow us to simulate impact on reliability and performance if more or less cars were added.
 
+[View Presentation Slides](https://docs.google.com/presentation/d/1etFFOftkjLICen6DKorVcrq1H48WtiUEq8xo2V0qY2Q/edit?usp=sharing)
+
 ## Prerequisites
 
 This project requires:
@@ -29,7 +31,7 @@ https://github.com/pd03-cs-665/final-project
 
 Because we are using the Flyweight and Dependency Injection structural design pattern, this implementation has a high level of flexibility. In the unit tests and concrete configuration example, the Green Line train fleet is used as an example, but this can easily be extended to support other models, and importantly, will not affect existing implementation when doing so.
 
-The `TrainConfiguration` interface can be implemented to accommodate a new fleet of trains, i.e. `RedLineTrainConfiguration` which defines the extrinsic (shared) data that all red line cars should have. The `TrainConfigurationFactory` is then responsible for creating the different types of `RedLineTrainConfiguration` we wish to have.
+The `TrainConfiguration` interface can be implemented to accommodate a new fleet of trains, i.e. `RedLineTrainConfiguration` which defines the intrinsic (shared) data that all red line cars should have. The `TrainConfigurationFactory` is then responsible for creating the different types of `RedLineTrainConfiguration` we wish to have.
 
 The `Train` object itself does not create its own configuration, but instead that dependency is injected into its constructor as a `TrainConfiguration config` object. This dependency injection means it can already be created with the new `RedLineTrainConfiguration` object without any code changes necessary. From the client's perspective, creating and interacting with a `Train` object remains the same.
 
@@ -37,7 +39,7 @@ The `Train` object itself does not create its own configuration, but instead tha
 
 Despite a `Train` object being relatively complex, having to store data like ID, model, current station, status, etc., the combination of the state and flyweight pattern breaks these components down and separates responsibilities.
 
-It's configuration data, like the line it serves and its model name, is created and managed in the `trainconfiguration` package. This keeps shared configuration information (extrinsic data) separate from the individual operational details (intrinsic data) of each train.
+It's configuration data, like the line it serves and its model name, is created and managed in the `trainconfiguration` package. This keeps shared configuration information (inrinsic data) separate from the individual operational details (intrinsic data) of each train.
 
  More complex behavioral logic, like its different statuses and location, are managed using the state design pattern. The states (moving, stopped, or in repair) are delegated to those `TrainState` object themselves instead of bloating the `Train` logic. Because both these approaches follow its standard design patterns, it is easy for other developers to immediately recognize.
 

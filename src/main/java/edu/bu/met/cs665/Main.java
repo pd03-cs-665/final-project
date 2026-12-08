@@ -79,11 +79,11 @@ public class Main {
         boolean running = true;
         while (running) {
             System.out.println("\n=================================");
-            System.out.println("       TRAINS! TRAINS! TRAINS!");
+            System.out.println("     TRAINS! TRAINS! TRAINS!");
             System.out.println("=================================");
             System.out.println("1. Run Naive Implementation");
             System.out.println("2. Run Flyweight Implementation");
-            System.out.println("3. Exit");
+            System.out.println("q. Exit");
             System.out.println("=================================");
             System.out.print("Select an option: ");
 
@@ -96,7 +96,7 @@ public class Main {
                 case "2":
                     runFlyweightImplementation();
                     break;
-                case "3":
+                case "q":
                     running = false;
                     System.out.println("Goodbye!");
                     break;

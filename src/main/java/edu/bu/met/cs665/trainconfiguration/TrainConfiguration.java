@@ -10,6 +10,6 @@ package edu.bu.met.cs665.trainconfiguration;
 
 public interface TrainConfiguration {
 
-    // Parameters are intrinsic (unique) data
+    // Parameters are extrinsic (unique) data
     void display(int trainId, String currentStation, String direction);
 }
